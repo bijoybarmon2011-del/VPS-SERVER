@@ -1,0 +1,12 @@
+{
+  "servers": {},
+  "users": {},
+  "settings": {
+    "maintenance": false,
+    "maintenance_msg": "System under maintenance.",
+    "theme_color": "#00ff41",
+    "site_name": "BIJOY VPS",
+    "auto_restart_interval": 300,
+    "normal_password": ""
+  }
+}
